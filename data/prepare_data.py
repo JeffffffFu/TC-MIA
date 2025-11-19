@@ -9,7 +9,7 @@ import torch
 from torch.utils.data import Subset
 
 
-def construct_dataset(imgs, labels, args): # todo: move to another script? like utils?
+def construct_dataset(imgs, labels, args):
     target_dataset, target_labels, shadow_dataset, shadow_labels = train_test_split(imgs, labels, test_size=0.5, random_state=args['random'])
     target_m, target_m_labels, target_um, target_um_labels = train_test_split(target_dataset, target_labels, test_size=0.2, random_state=args['random'])
     shadow_m, shadow_m_labels, shadow_um, shadow_um_labels = train_test_split(shadow_dataset, shadow_labels, test_size=0.2, random_state=args['random'])
@@ -34,7 +34,6 @@ def split_dataset(train_dataset, random):
 
 
     target_dataset, shadow_dataset = train_test_split(train_dataset, test_size=0.5, random_state=random)
-   # target_m, target_um= train_test_split(target_dataset, test_size=0.2, random_state=random)
     shadow_m, shadow_um = train_test_split(shadow_dataset, test_size=0.2, random_state=random)
 
 

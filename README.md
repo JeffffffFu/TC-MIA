@@ -1,8 +1,8 @@
-# TC-MIA
+# TC-UMIA
 
 
 This repository is the official implementation of the paper: 
-#### Revisiting Privacy Leakage in Machine Unlearning: A Tri-class Membership Inference Approach
+#### Revisiting Privacy Leakage in Machine Unlearning: Membership Inference Beyond the Forgotten Set
 
 
 ## Installation
@@ -21,7 +21,7 @@ python main.py --pre_train both --U_method retrain --dataset_name tinyimagenet -
 python main.py --pre_train both --U_method retrain --dataset_name cinic10 --net_name resnet18 --num_epochs 50 --proportion_of_group_unlearn 0.02 --trials 3  --observations 5  --device cuda:0
 ```
 
-2. TC_MIA
+2. TC_UMIA
 ```bash
 python main.py --attack_method TC_MIA --U_method retrain --dataset_name cifar10 --net_name resnet18  --trials 3 --proportion_of_group_unlearn 0.02 --observations 5 --device cuda:0
 python main.py --attack_method TC_MIA --U_method retrain --dataset_name cifar10 --net_name resnet18  --trials 3 --proportion_of_group_unlearn 0.02 --observations 5 --device cuda:0
